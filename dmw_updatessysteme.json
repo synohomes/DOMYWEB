@@ -1,0 +1,10 @@
+[
+    {
+        "titre": "Mise à jour du jour",
+        "soustitre": "sous titre de la mise à jour",
+        "date": "2026-12-07",
+        "update": "1226",
+        "description": "Description de la mise à jour.",
+        "download_url": "https://lien_de_la_mise_a_jour_en_.ZIP.zip"
+    }
+]
